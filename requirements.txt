@@ -1,6 +1,6 @@
 psycopg2-binary~=2.9
 flask~=3.1
-fastapi~=0.136
+fastapi~=0.137
 uvicorn~=0.47
 pydantic~=2.13
 pyyaml~=6.0
